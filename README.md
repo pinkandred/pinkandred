@@ -4,4 +4,4 @@ I'm a creative director who builds music, games and tools with a crew of AI agen
 
 **Conductor** (coming soon): a grid-first Linux DAW with a session band that follows a chord track.
 
-I work daily with Claude Code, Codex, Gemini and Grok. Grok has been on the Verdell crew since the early work.
+Grok has been on the Verdell crew since the early work.
