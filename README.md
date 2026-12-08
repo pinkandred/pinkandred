@@ -28,6 +28,14 @@ A groovebox for Linux and macOS: a sequencer, synthesizers and a tape machine in
 
 Subtractive, wavetable, FM, granular and sampler engines, plus 16-voice drum tracks. Chord tracks that the other tracks follow. Everything plays out through a model of a 2-inch studio tape machine. Swift engine, Qt/QML faceplate. AGPL-3.0.
 
+## [Strange Resonance](https://mysteryschools.itch.io/strange-resonance)
+
+My entry for the 2026 Epic AI MegaJam: a 2.5D action platformer in Unreal Engine 5, built with a crew of AI agents.
+
+[![Patch, a small robot, faces Lord Tritonus, the living synthesizer, in a cave of glowing jelly](img/strange-resonance.png)](https://mysteryschools.itch.io/strange-resonance)
+
+Patch, a little robot built from old synthesizer parts, falls into a dream made of the music once played on them. His synth is his voice, his tool and his weapon: play real notes to open harmonic locks and raise platforms. Every sound he makes is synthesized live, in the key of the song. Four levels and a boss fight against Lord Tritonus. Windows, and Linux through Proton. [Play it on itch.io](https://mysteryschools.itch.io/strange-resonance) or [watch the gameplay](https://youtu.be/J2Zjvm-9vxo).
+
 ## Conductor (coming soon)
 
 A grid-first Linux DAW, forked from Transit, with a session band of drums, bass and keys that follows your chord track.
@@ -36,4 +44,4 @@ A grid-first Linux DAW, forked from Transit, with a session band of drums, bass 
 
 The crew: Claude Code, Codex, Gemini and Grok.
 
-Built in: Python · TypeScript · Swift · Rust · Qt/QML
+Built in: Python · TypeScript · Swift · Rust · Qt/QML · Unreal Engine
